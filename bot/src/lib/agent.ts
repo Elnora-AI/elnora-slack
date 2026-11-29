@@ -11,7 +11,7 @@ function maxSteps(): number {
 /**
  * The Slack agent loop. Model and behavior are env-driven:
  *   LLM_PROVIDER / BOT_MODEL / any provider key — see llm-provider.ts
- *   MAX_STEPS — tool-loop cap (default 15)
+ *   MAX_STEPS — tool steps per chunk (default 15); a request runs as many chunks as it needs (agent-run.ts)
  */
 export const agent = new ToolLoopAgent({
 	model: resolveModel(),
