@@ -67,7 +67,7 @@
   "devDependencies": {
     "@biomejs/biome": "^2.6.7",
     "@slack/web-api": "^8.0.0",
-    "@types/node": "^26.2.0",
+    "@types/node": "^26.6.12",
     "commander": "^15.1.0",
     "esbuild": "^0.28.2",
     "tsx": "^4.23.15",
