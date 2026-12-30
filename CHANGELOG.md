@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.4](https://github.com/Elnora-AI/elnora-slack/compare/v0.4.3...v0.4.4) (2026-12-30)
+
+
+### Bug Fixes
+
+* **deps:** update axios to 1.23.0 ([#211](https://github.com/Elnora-AI/elnora-slack/issues/211)) ([2dc78d4](https://github.com/Elnora-AI/elnora-slack/commit/2dc78d4f3a180edb06b1c2be04434a5b454ae05e))
+
 ## [0.4.3](https://github.com/Elnora-AI/elnora-slack/compare/v0.4.2...v0.4.3) (2026-11-29)
 
 
