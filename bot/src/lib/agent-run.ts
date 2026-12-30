@@ -22,8 +22,7 @@ export interface Chunk {
 }
 
 export type RunOutcome =
-	| { done: true; text: string; toolNames: string[] }
-	| { done: false; messages: ModelMessage[]; toolNames: string[] };
+	{ done: true; text: string; toolNames: string[] } | { done: false; messages: ModelMessage[]; toolNames: string[] };
 
 export async function runInChunks(
 	messages: ModelMessage[],
